@@ -1,0 +1,20 @@
+{
+  "mae": 6.176503744144382,
+  "rmse": 9.299267515078613,
+  "r2": 0.985331398852935,
+  "n_rows": 2000,
+  "n_train": 1400,
+  "n_test": 600,
+  "options": {
+    "traffic_density": [
+      "High",
+      "Low",
+      "Medium"
+    ],
+    "driving_style": [
+      "Aggressive",
+      "Eco",
+      "Normal"
+    ]
+  }
+}
